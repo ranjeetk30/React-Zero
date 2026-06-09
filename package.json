@@ -1,0 +1,30 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This is React by Ranjeet",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranjeetk30/React-Zero.git"
+  },
+  "keywords": [
+    "react",
+    "ranjeet"
+  ],
+  "author": "Ranjeet Kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ranjeetk30/React-Zero/issues"
+  },
+  "homepage": "https://github.com/ranjeetk30/React-Zero#readme",
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "browserlist": [
+    "last 2 versions"
+  ]
+}
