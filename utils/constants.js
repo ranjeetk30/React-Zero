@@ -1,0 +1,2 @@
+export const Header_Logo ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf0_W3fJ9iHAqeRNyM8yAkJ2UVw7E4Eo9Tbuj9l30y4g&s=10";
+export const Res_Logo = "https://media-assets.swiggy.com/swiggy/image/upload/";
